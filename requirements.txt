@@ -1,4 +1,4 @@
-\# Manipulação e Análise de Dados 
+# Manipulação e Análise de Dados 
 pandas 
 numpy 
 #Pré-processamento, Separação de Dados e Métricas 
