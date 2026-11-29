@@ -1,13 +1,5 @@
-# Manipulação e Análise de Dados 
-pandas 
-numpy 
-#Pré-processamento, Separação de Dados e Métricas 
-scikit-learn 
-# Framework de Redes Neurais (Escolha uma das opções abaixo) 
-torch 
-# tensorflow # (Alternativa ao PyTorch, caso prefira usar Keras/TensorFlow) 
-# Visualização e Gráficos 
-matplotlib 
-seaborn 
-# Prototipagem (Opcional, caso use Jupyter Notebooks) 
-jupyter
+# Dependências usadas pelo projeto, exceto PyTorch.
+pandas
+scikit-learn
+matplotlib
+seaborn
