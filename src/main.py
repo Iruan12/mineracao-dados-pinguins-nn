@@ -1,8 +1,13 @@
+import torch
+
 from preprocessing import carregar_e_preparar_dados
 from model import RedeNeuralPinguins
 from train import treinar_modelo, avaliar_e_salvar_graficos
 
+
 def main():
+    torch.manual_seed(42)
+
     # 1. Carregar e Pré-processar Dados
     dados, mapeamento_especies, num_entradas = carregar_e_preparar_dados()
 
